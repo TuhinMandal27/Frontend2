@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Weather Alerts | KrishakSathi</title>
+  <script defer src="js/weather.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.0/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-chat-pattern">
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="nav-logo">KrishakSathi</div>
+  <a href="index.html" class="nav-link">Home</a>
+</div>
+
+<!-- Page Content -->
+<div class="page-wrapper">
+  <div class="card">
+
+    <div class="page-icon">🌦</div>
+
+    <h1 class="page-title">Weather Alerts</h1>
+    <p class="page-subtitle">
+      Get real-time weather updates for your area
+    </p>
+
+    <input
+      id="city"
+      class="input"
+      placeholder="Enter your city (e.g. Kolkata)"
+    />
+
+    <button id="getWeather" class="btn btn-primary">
+      Get Weather
+    </button>
+
+    <div id="result"></div>
+
+  </div>
+</div>
+
+<script src="js/weather.js"></script>
+</body>
+
+</html>

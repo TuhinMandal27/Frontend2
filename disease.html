@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Disease Detection | KrishakSathi</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/disease.js"></script>
+</head>
+
+<body class="bg-chat-pattern">
+
+<!-- Navbar -->
+<div class="navbar">
+  <div class="nav-logo">KrishakSathi</div>
+  <a href="index.html" class="nav-link">Home</a>
+</div>
+
+<!-- Page Content -->
+<div class="page-wrapper">
+  <div class="card">
+
+    <div class="page-icon">🦠</div>
+
+    <h1 class="page-title">Disease Detection</h1>
+    <p class="page-subtitle">
+      Upload a plant image to detect disease
+    </p>
+
+    <input
+      type="file"
+      id="image"
+      accept="image/*"
+    />
+
+    <button id="predict" class="btn btn-danger">
+      Detect Disease
+    </button>
+
+    <div id="result"></div>
+
+  </div>
+</div>
+
+</body>
+</html>
