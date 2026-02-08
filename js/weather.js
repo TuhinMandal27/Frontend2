@@ -72,3 +72,13 @@ function formatTime(timestamp) {
   const date = new Date(timestamp * 1000);
   return date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
 }
+
+fetch("http://127.0.0.1:5000/api/weather", {
+  method: "POST",
+  headers: {"Content-Type": "application/json"},
+  body: JSON.stringify({ city })
+})
+.then(res => res.json())
+.then(data => weatherBox.innerText = data.weather);
+
+
